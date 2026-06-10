@@ -1,0 +1,14 @@
+# Maven compiled output
+target/
+
+# SQLite Database (CRITICAL: Do not upload your actual passwords!)
+*.db
+vault.db
+
+# IDE/Editor specific files
+.vscode/
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
